@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# VSCode
+.vscode/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Virtual environments
+.env/
+.venv/
+
+# Node.js (if applicable)
+node_modules/
+
+# Others
+*.sqlite3
+*.db
+*.bak
+*.tmp
+*.swp
+*.swo
+models/*
+
+# Ignore secrets
+*.env.local
+.env.*
+secrets.json
